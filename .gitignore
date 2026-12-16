@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+AI_LOG.md
+.env
+.readme-check.ps1

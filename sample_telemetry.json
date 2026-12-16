@@ -1,0 +1,7 @@
+[
+  {"device_id":"MTR-001","timestamp":"2026-12-16T08:00:00Z","kwh":142.5,"status":"ok"},
+  {"device_id":"MTR-002","timestamp":"2026-12-16T08:00:00Z","kwh":"198.4 kWh","status":"ok"},
+  {"device_id":"MTR-003","timestamp":"2026-12-16T08:00:00Z","kwh":-12.0,"status":"ok"},
+  {"device_id":"","timestamp":"2026-12-16T08:05:00Z","kwh":88.1,"status":"ok"},
+  {"device_id":"MTR-001","timestamp":"2026-12-16T08:00:00Z","kwh":142.5,"status":"ok"}
+]
