@@ -130,9 +130,9 @@ Confirm the restart story if someone says the count reset after a deploy: `total
 
 ### Step 4. Dashboard
 
-This repository does not contain the dashboard. There is no dashboard command to run here.
+Hand off only when step 2 shows `/health` status `ok` and step 3 shows a `MTR-001` row whose `timestamp` falls inside the reported window. Send the dashboard owner the `device_id`, `timestamp`, and `kwh` from that query.
 
-Hand off only when step 2 shows `/health` status `ok` and step 3 shows a `MTR-001` row whose `timestamp` falls inside the reported window. Send the dashboard owner the `device_id`, `timestamp`, and `kwh` from that query. If the database does not have a fresh row, the dashboard is not the fault. Escalate using step 1 or step 3 instead.
+If the database does not contain a fresh row, there is not yet evidence that the issue is in the dashboard. Continue investigating using step 1 or step 3 instead.
 
 ## 3. Product and usability proposal
 
